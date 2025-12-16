@@ -1,0 +1,2 @@
+# Pengujian-Distribusi-Tinggi-Badan-Siswa-Menggunakan-Goodness-of-Fit
+Proyek ini bertujuan untuk menganalisis distribusi tinggi badan mahasiswa  kelas 2023B Unesa Sains Data dengan menggunakan metode statistika goodness-of-fit, yaitu uji  Chi-Square, Kolmogorov-Smirnov, dan Anderson-Darling. Uji-uji ini akan  membantu dalam evaluasi apakah tinggi badan siswa dalam kelas mengikuti  distribusi normal atau tidak. 
